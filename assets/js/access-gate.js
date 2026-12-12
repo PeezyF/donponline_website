@@ -1,6 +1,6 @@
 (() => {
   "use strict";
-  const gateUrl = () => "/?next=" + encodeURIComponent(location.pathname + location.search + location.hash);
+  const gateUrl = () => "/members.html#signin-form";
   const deny = () => { document.documentElement.classList.remove("member-access-ready"); location.replace(gateUrl()); };
   const config = window.DONPONLINE_CONFIG || {};
   if (!window.supabase?.createClient || !config.supabaseUrl || !config.supabasePublishableKey) { deny(); return; }
